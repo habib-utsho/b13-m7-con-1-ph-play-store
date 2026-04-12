@@ -19,6 +19,7 @@ const AppDetails = () => {
       </div>
     );
   }
+  
   const handleInstallApp = () => {
     setInstalledApps([...installedApps, expectedApp]);
     toast.success(`${expectedApp.title} is installed!`);
